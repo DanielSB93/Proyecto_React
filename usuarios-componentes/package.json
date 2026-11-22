@@ -1,0 +1,13 @@
+{
+  "name": "usuarios-componentes",
+  "version": "1.0.2",
+  "description": "Componentes React para cargar y mostrar una lista de usuarios desde una API",
+  "type": "module",
+  "main": "index.js",
+  "files": ["index.js", "*.jsx"],
+  "author": "Daniel Sánchez Bartolomé",
+  "license": "ISC",
+  "peerDependencies": {
+    "react": ">=18"
+  }
+}
