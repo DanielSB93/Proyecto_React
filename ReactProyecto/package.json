@@ -12,7 +12,7 @@
   "dependencies": {
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "usuarios-componentes": "file:../usuarios-componentes/usuarios-componentes-1.0.2.tgz"
+    "usuarios-componentes": "file:../usuarios-componentes/usuarios-componentes-1.0.3.tgz"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
