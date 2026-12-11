@@ -1,7 +1,7 @@
 {
   "name": "usuarios-componentes",
-  "version": "1.0.2",
-  "description": "Componentes React para cargar y mostrar una lista de usuarios desde una API",
+  "version": "1.0.3",
+  "description": "Componentes React para cargar y mostrar una lista de usuarios desde una API, añdimos email",
   "type": "module",
   "main": "index.js",
   "files": ["index.js", "*.jsx"],

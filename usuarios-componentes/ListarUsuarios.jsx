@@ -21,6 +21,7 @@ export default function ListarUsaurios({ usuarios = [] }) {
                     <th>Foto</th>
                     <th>Nombre y Apellidos</th>
                     <th>Fecha Nacimiento</th>
+                    <th>Email</th> 
                 </tr>
             </thead>
             <tbody >
@@ -30,6 +31,7 @@ export default function ListarUsaurios({ usuarios = [] }) {
                         <td><img src={u.urlImagen} alt={`Foto de ${u.nombre}`} width="50" /></td>
                         <td>{u.nombre} {u.apellidos}</td>
                         <td>{u.fechaNacimiento}</td>
+                        <td>{u.email}</td>  
                     </tr>
                 ))}
             </tbody>
